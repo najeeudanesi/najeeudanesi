@@ -3,11 +3,12 @@
 
 ## Hi 👋 I'm Najiu!
 
-I'm a **Frontend Engineer** with 6+ years of experience building responsive, accessible web applications with **React, Next.js, and Vue/Nuxt**. I currently lead frontend development on an internal **ERP platform** at Outsource Global — automating payroll, recruitment, and attendance workflows and driving a 200% increase in captured talent-pool data.
+I'm a **Full-Stack Engineer** with 6+ years of experience building and shipping web applications end-to-end — responsive, accessible frontends in **React, Next.js, and Vue/Nuxt**, backed by REST APIs in **Ruby on Rails, Node.js, and Nest.js** on PostgreSQL and MySQL. At Outsource Global I lead frontend development of an internal **ERP platform** and build the backend endpoints that power it — automating payroll, recruitment, and attendance workflows and driving a 200% increase in captured talent-pool data.
 
-- 🔭 Leading frontend for a multi-module ERP (Payroll, Recruitment, Task Management, Attendance)
-- 🌱 Extending my full-stack range with Node.js, Nest.js, and Ruby on Rails
-- 💬 Ask me about React/Next architecture, design systems, and web accessibility
+- 🔭 Building a multi-module ERP (Payroll, Recruitment, Task Management, Attendance) from API to UI
+- ⚙️ Designing and integrating REST APIs with Ruby on Rails, Node.js, and Nest.js
+- 💬 Ask me about React/Next architecture, API design, design systems, and web accessibility
+- 🌐 Portfolio: [najiu-danesi-dev.netlify.app](https://najiu-danesi-dev.netlify.app)
 - 🎓 Alumnus of [Qwasar Silicon Valley](https://qwasar.io/)
 
 ---
@@ -33,6 +34,7 @@ I'm a **Frontend Engineer** with 6+ years of experience building responsive, acc
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
